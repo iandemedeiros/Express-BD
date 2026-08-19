@@ -13,7 +13,7 @@ const alunos = [
         {id:4, nome: 'jose', curso: 'ads'}
 ]
 
-//funçao auxiliar 
+gi
 
 function buscarAlunoPorId(id){
     return alunos.filter(aluno => aluno.id == id)
@@ -61,4 +61,4 @@ app.delete('/alunos/:id',(req,res) => {
     res.send(`aluno com id ${req.params.id} excluido com sucesso!`)
 });
 
-export default app
+export default app                                                                                                                                                      
